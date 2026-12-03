@@ -1,0 +1,324 @@
+{
+  "masuk": [
+    {
+      "id": 1,
+      "tgl": "2026-12-03",
+      "asal": "Dinas Pendidikan Provinsi Jawa Timur",
+      "perihal": "Undangan rapat koordinasi kepala sekolah SMA/SMK",
+      "tujuan": "Kepala Sekolah",
+      "status": "Baru"
+    },
+    {
+      "id": 2,
+      "tgl": "2026-12-02",
+      "asal": "Cabang Dinas Pendidikan Wilayah Surabaya",
+      "perihal": "Pemutakhiran data Dapodik semester ganjil",
+      "tujuan": "Wakasek Kurikulum",
+      "status": "Diproses"
+    },
+    {
+      "id": 3,
+      "tgl": "2026-11-30",
+      "asal": "Badan Kepegawaian Daerah",
+      "perihal": "Usulan kenaikan gaji berkala pegawai",
+      "tujuan": "Kepala TU",
+      "status": "Diproses"
+    },
+    {
+      "id": 4,
+      "tgl": "2026-11-28",
+      "asal": "Puskesmas setempat",
+      "perihal": "Jadwal skrining kesehatan peserta didik",
+      "tujuan": "Wakasek Kesiswaan",
+      "status": "Selesai"
+    },
+    {
+      "id": 5,
+      "tgl": "2026-11-25",
+      "asal": "Universitas mitra",
+      "perihal": "Permohonan izin observasi dan PPL mahasiswa",
+      "tujuan": "Wakasek Humas",
+      "status": "Baru"
+    },
+    {
+      "id": 6,
+      "tgl": "2026-11-21",
+      "asal": "Komite Sekolah",
+      "perihal": "Undangan rapat pleno komite",
+      "tujuan": "Kepala Sekolah",
+      "status": "Selesai"
+    }
+  ],
+  "keluar": [
+    {
+      "id": 1,
+      "tgl": "2026-12-03",
+      "no": "421.3/005/2026",
+      "tujuan": "Yang berkepentingan",
+      "perihal": "Surat Keterangan Siswa Aktif",
+      "jenis": "Surat Keterangan",
+      "status": "Ditandatangani"
+    },
+    {
+      "id": 2,
+      "tgl": "2026-12-01",
+      "no": "421.3/004/2026",
+      "tujuan": "Cabang Dinas Pendidikan Wilayah Surabaya",
+      "perihal": "Laporan data Dapodik semester ganjil",
+      "jenis": "Lainnya",
+      "status": "Terkirim"
+    },
+    {
+      "id": 3,
+      "tgl": "2026-11-29",
+      "no": "421.3/003/2026",
+      "tujuan": "Panitia seleksi perguruan tinggi",
+      "perihal": "Surat Rekomendasi peserta didik",
+      "jenis": "Surat Rekomendasi",
+      "status": "Terkirim"
+    },
+    {
+      "id": 4,
+      "tgl": "2026-11-26",
+      "no": "421.3/002/2026",
+      "tujuan": "Guru dan tenaga kependidikan",
+      "perihal": "Undangan rapat evaluasi semester",
+      "jenis": "Surat Undangan",
+      "status": "Terkirim"
+    },
+    {
+      "id": 5,
+      "tgl": "2026-11-24",
+      "no": "421.3/001/2026",
+      "tujuan": "Peserta pelatihan",
+      "perihal": "Surat Tugas mengikuti workshop kurikulum",
+      "jenis": "Surat Tugas",
+      "status": "Draft"
+    }
+  ],
+  "gtk": [
+    {
+      "id": 1,
+      "n": "Dra. Endang Sulistyowati, M.Pd.",
+      "j": "Wakasek Kurikulum",
+      "t": "Guru",
+      "s": "PNS",
+      "u": "Bahasa Indonesia",
+      "k": "2026-12-27"
+    },
+    {
+      "id": 2,
+      "n": "Agus Prasetyo, S.Pd.",
+      "j": "Guru Mata Pelajaran",
+      "t": "Guru",
+      "s": "PNS",
+      "u": "Matematika",
+      "k": "2027-02-16"
+    },
+    {
+      "id": 3,
+      "n": "Rina Kusumawardani, S.Pd.",
+      "j": "Guru Mata Pelajaran",
+      "t": "Guru",
+      "s": "PPPK",
+      "u": "Biologi",
+      "k": "2027-05-12"
+    },
+    {
+      "id": 4,
+      "n": "Budi Hartono, S.Kom.",
+      "j": "Kepala Tata Usaha",
+      "t": "Tendik",
+      "s": "PNS",
+      "u": "Tata Usaha",
+      "k": "2027-01-13"
+    },
+    {
+      "id": 5,
+      "n": "Dewi Anggraini, S.Pd.",
+      "j": "Guru BK",
+      "t": "Guru",
+      "s": "PNS",
+      "u": "Bimbingan Konseling",
+      "k": "2027-07-21"
+    },
+    {
+      "id": 6,
+      "n": "Fajar Nugroho, S.Pd.",
+      "j": "Guru Mata Pelajaran",
+      "t": "Guru",
+      "s": "GTT",
+      "u": "Pendidikan Jasmani",
+      "k": null
+    },
+    {
+      "id": 7,
+      "n": "Lina Marlina, A.Md.",
+      "j": "Bendahara",
+      "t": "Tendik",
+      "s": "PPPK",
+      "u": "Keuangan",
+      "k": "2027-04-02"
+    },
+    {
+      "id": 8,
+      "n": "Hendra Wijaya, S.Si.",
+      "j": "Guru Mata Pelajaran",
+      "t": "Guru",
+      "s": "PNS",
+      "u": "Fisika",
+      "k": "2026-12-15"
+    },
+    {
+      "id": 9,
+      "n": "Maya Safitri, S.Pd.",
+      "j": "Guru Mata Pelajaran",
+      "t": "Guru",
+      "s": "GTT",
+      "u": "Bahasa Inggris",
+      "k": null
+    },
+    {
+      "id": 10,
+      "n": "Yusuf Maulana",
+      "j": "Teknisi Laboratorium",
+      "t": "Tendik",
+      "s": "PTT",
+      "u": "Laboratorium",
+      "k": null
+    }
+  ],
+  "arsip": [
+    {
+      "id": 1,
+      "nama": "SK Pembagian Tugas Mengajar Semester Ganjil",
+      "kat": "SK dan Penugasan",
+      "tgl": "2026-08-05"
+    },
+    {
+      "id": 2,
+      "nama": "Rencana Kerja Sekolah 2026-2030",
+      "kat": "Dokumen EKS",
+      "tgl": "2026-02-06"
+    },
+    {
+      "id": 3,
+      "nama": "Laporan Realisasi BOS Triwulan III",
+      "kat": "Keuangan",
+      "tgl": "2026-10-19"
+    },
+    {
+      "id": 4,
+      "nama": "Daftar Urut Kepangkatan (DUK)",
+      "kat": "Kepegawaian",
+      "tgl": "2026-10-04"
+    },
+    {
+      "id": 5,
+      "nama": "Kalender Pendidikan 2026/2027",
+      "kat": "Kurikulum",
+      "tgl": "2026-07-16"
+    },
+    {
+      "id": 6,
+      "nama": "Inventaris Barang Milik Daerah",
+      "kat": "Sarpras",
+      "tgl": "2026-09-14"
+    },
+    {
+      "id": 7,
+      "nama": "Notulen Rapat Evaluasi Tengah Semester",
+      "kat": "Dokumen EKS",
+      "tgl": "2026-11-03"
+    },
+    {
+      "id": 8,
+      "nama": "Rekap Surat Masuk Bulan Lalu",
+      "kat": "Surat Masuk",
+      "tgl": "2026-11-13"
+    }
+  ],
+  "eks": {
+    "0-0": true,
+    "0-1": true,
+    "0-2": true,
+    "1-0": true,
+    "1-1": true,
+    "1-2": true,
+    "1-3": true,
+    "2-0": true,
+    "2-1": true,
+    "3-0": true,
+    "3-1": true,
+    "3-3": true,
+    "4-0": true,
+    "4-2": true,
+    "5-0": true,
+    "5-1": true,
+    "5-3": true,
+    "6-0": true,
+    "6-1": true,
+    "6-2": true,
+    "7-0": true,
+    "7-1": true,
+    "7-2": true,
+    "7-3": true
+  },
+  "cfg": {
+    "sekolah": "SMA Negeri 9 Surabaya",
+    "kota": "Surabaya",
+    "alamat": "Jl. Wijaya Kusuma No. 48, Ketabang, Kec. Genteng, Surabaya 60272",
+    "kepsek": "",
+    "nip": ""
+  },
+  "siswa": [
+    {
+      "tingkat": "Kelas X",
+      "rombel": 12,
+      "laki": 196,
+      "perempuan": 204
+    },
+    {
+      "tingkat": "Kelas XI",
+      "rombel": 12,
+      "laki": 190,
+      "perempuan": 206
+    },
+    {
+      "tingkat": "Kelas XII",
+      "rombel": 12,
+      "laki": 188,
+      "perempuan": 216
+    }
+  ],
+  "mutasi": [
+    {
+      "id": 1,
+      "tgl": "2026-11-23",
+      "jenis": "Masuk",
+      "kelas": "Kelas X",
+      "keterangan": "Pindah masuk dari SMA di luar kota"
+    },
+    {
+      "id": 2,
+      "tgl": "2026-11-15",
+      "jenis": "Keluar",
+      "kelas": "Kelas XI",
+      "keterangan": "Pindah keluar mengikuti tugas orang tua"
+    },
+    {
+      "id": 3,
+      "tgl": "2026-11-08",
+      "jenis": "Keluar",
+      "kelas": "Kelas X",
+      "keterangan": "Pindah domisili keluarga"
+    },
+    {
+      "id": 4,
+      "tgl": "2026-10-30",
+      "jenis": "Masuk",
+      "kelas": "Kelas XI",
+      "keterangan": "Pindah masuk dari sekolah lain di Surabaya"
+    }
+  ]
+}
